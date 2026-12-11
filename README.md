@@ -1,40 +1,40 @@
-# 💬 WhatsApp Web Clone
+#  WhatsApp Web Clone
 
 A responsive WhatsApp Web UI clone built using HTML and CSS.
 This project replicates the layout and design of WhatsApp Web, focusing on UI structure, chat layout, and responsive design.
 
 ---
 
-## 🚀 Features
+##  Features
 
-* 💬 WhatsApp-style chat interface
-* 🧭 Sidebar with chats and contacts
-* 📱 Responsive design (works on different screen sizes)
-* 🎨 Clean and modern UI
-* ⚡ Lightweight (pure HTML & CSS)
+*  WhatsApp-style chat interface
+*  Sidebar with chats and contacts
+*  Responsive design (works on different screen sizes)
+*  Clean and modern UI
+*  Lightweight (pure HTML & CSS)
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 * HTML5
 * CSS3
 
 ---
 
-## 🌍 Live Demo
+##  Live Demo
 
 🔗 https://varun-kumar-reddy-p.github.io/WhatsApp_web/
 
 ---
 
-## 📸 Preview
+##  Preview
 
 ![WhatsApp UI Preview](whatsapp.png) 
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```id="n3x9qa"
 WhatsApp_web/
@@ -45,7 +45,7 @@ WhatsApp_web/
 
 ---
 
-## 🎯 Purpose
+##  Purpose
 
 This project was developed to:
 
@@ -55,7 +55,7 @@ This project was developed to:
 
 ---
 
-## 📌 Future Improvements
+##  Future Improvements
 
 * Add JavaScript for real-time chat interactions
 * Implement message sending functionality
@@ -64,7 +64,7 @@ This project was developed to:
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Varun Kumar Reddy**
 
@@ -73,6 +73,6 @@ This project was developed to:
 
 ---
 
-## ⭐ Support
+##  Support
 
 If you found this project useful, consider giving it a ⭐ on GitHub!
